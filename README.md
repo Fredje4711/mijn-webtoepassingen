@@ -1,0 +1,28 @@
+# Mijn webtoepassingen
+
+Persoonlijke verzameling van Freddy Sleeuwaert met korte uitleg, categorieën,
+zoeken en links naar toepassingen.
+
+Website: https://fredje4711.github.io/mijn-webtoepassingen/
+
+## Bestanden
+
+- `index.html`: het overzicht.
+- `style.css`: donkere, responsieve vormgeving.
+- `app.js`: zoeken, filters en toestelmelding.
+- `catalogus.js`: de toepassingentegels en hun links.
+- `intropresentatie.html`: definitieve video met geluid, andere MP4-versies en PPTX/Canva.
+- `favicon.svg`: het kleine browserpictogram.
+
+Het overzicht gebruikt gewone HTML, CSS en JavaScript. Er is geen installatie
+of bouwstap nodig. GitHub Pages publiceert de hoofdmap van branch `main`.
+De toepassingen en video's blijven op hun bestaande adressen staan.
+
+## Later op Easyhost
+
+Dezelfde zes websitebestanden kunnen later in de webmap van een eigen
+hostingpakket worden geplaatst. De onderlinge links zijn relatief. Een eigen
+domeinnaam wordt pas ingesteld wanneer die beschikbaar is. Er is nu geen
+Easyhost-account of domein gekoppeld.
+
+Apparaatherkenning geeft een gebruiksmelding en is geen toegangsbeveiliging.

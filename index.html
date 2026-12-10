@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Persoonlijke verzameling — Freddy Sleeuwaert</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="catalogus.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#verzameling">Naar de toepassingen</a>
+  <main>
+    <header class="simple-header"><h1>Persoonlijke verzameling van Freddy Sleeuwaert</h1></header>
+    <section class="library" id="verzameling" aria-label="Toepassingen">
+      <div class="filters"><label class="search"><span>Zoek een toepassing</span><input id="search" type="search" placeholder="Bijvoorbeeld voeding, quiz of QR…" autocomplete="off"></label><label><span>Wat interesseert je?</span><select id="category"><option value="all">Alle onderwerpen</option></select></label><label><span>Op welk toestel?</span><select id="device"><option value="all">Alle toestellen</option><option value="both">Gsm en computer</option><option value="computer">Alleen computer</option><option value="phone">Vooral gsm</option></select></label></div>
+      <p id="count" class="result-count" role="status" aria-live="polite"></p>
+      <div id="cards" class="cards"></div><p id="empty" class="empty" hidden>Geen toepassing gevonden. Probeer een ander zoekwoord of kies ‘Alle onderwerpen’.</p>
+      <noscript><p>Schakel JavaScript in om de verzameling en de toestelmeldingen te gebruiken.</p></noscript>
+    </section>
+  </main>
+  <footer><p>Maker: Freddy Sleeuwaert</p></footer>
+  <dialog id="computer-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><div class="dialog-inner"><span class="device-art" aria-hidden="true">▰</span><h2 id="dialog-title">Even verder op je computer</h2><p id="dialog-description"></p><p class="muted">Open dit overzicht op je computer of laptop om deze toepassing te gebruiken.</p><button id="dialog-close" class="primary">Terug naar het overzicht</button></div></dialog>
+</body>
+</html>

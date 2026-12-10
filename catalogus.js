@@ -1,0 +1,218 @@
+window.CATALOGUS = [
+  {
+    "id": "cijfers",
+    "name": "Diabetes in Cijfers",
+    "description": "Interactieve cijfers en inzichten over diabetes in België en Limburg.",
+    "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/diabetes-in-cijfers/index.html",
+    "category": "gezondheid",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "ketovoor",
+    "name": "Ketovoor-app",
+    "description": "Ontdek de Ketovoor-voedingsapp met recepten, dagoverzicht en weekplanning.",
+    "url": "https://ketovoor-app.vercel.app/",
+    "category": "gezondheid",
+    "device": "both",
+    "deviceNote": "Bestaand online adres. Bewaarde gegevens blijven bij je browser en toestel."
+  },
+  {
+    "id": "koolhydraten-assistent",
+    "name": "Koolhydraten Assistent",
+    "description": "Stel maaltijden samen, zoek voedingsmiddelen en bekijk de hoeveelheid koolhydraten. De invoer blijft op het gebruikte toestel.",
+    "url": "https://fredje4711.github.io/KoolhydratenAssistent/",
+    "category": "gezondheid",
+    "device": "both",
+    "deviceNote": "Je invoer wordt op het gebruikte toestel bewaard."
+  },
+  {
+    "id": "calculator",
+    "name": "Koolhydraten Calculator",
+    "description": "Bereken snel koolhydraten per portie of volledige maaltijd.",
+    "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/apps/calculator/index.html",
+    "category": "gezondheid",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "scanner",
+    "name": "Koolhydraten Scanner",
+    "description": "Gebruik een foto van je maaltijd, met extra tekst of spraak, om koolhydraten te laten schatten.",
+    "url": "https://carbo-app.vercel.app/",
+    "category": "gezondheid",
+    "device": "phone",
+    "deviceNote": "Bedoeld voor installatie en gebruik op je gsm."
+  },
+  {
+    "id": "risicotest",
+    "name": "Risicotest Diabetes",
+    "description": "Interactieve test die het risico op diabetes type 2 helpt inschatten.",
+    "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/risicotest-diabetes/index.html",
+    "category": "gezondheid",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "risicotest-gsm",
+    "name": "Risicotest — gsm en persoonlijk verslag",
+    "description": "Open de mobiele risicotest met een persoonlijk PDF-verslag.",
+    "url": "https://fredje4711.github.io/bevraging/risicotest/index.html",
+    "category": "gezondheid",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "diabetes-qa",
+    "name": "100 Diabetes Q&A",
+    "description": "Honderd heldere vragen en antwoorden over leven met diabetes.",
+    "url": "https://fredje4711.github.io/Q-A_Diabetes_100/",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "repo-Q-A_Diabetes_111",
+    "name": "111 vragen over diabetes",
+    "description": "Doorzoek een verzameling vragen en antwoorden van de Diabetes Infolijn, verdeeld over verschillende onderwerpen.",
+    "url": "https://fredje4711.github.io/Q-A_Diabetes_111/org_updated_111.html",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "quiz-handleiding",
+    "name": "Handleiding Live Quiz",
+    "description": "Actuele handleiding voor voorbereiden, organiseren en spelen, met oefenuitleg en de korte uitlegvideo.",
+    "url": "https://fredje4711.github.io/live-diabetes-quiz/handleiding.html",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "duel",
+    "name": "Koolhydraten Duel",
+    "description": "Test je kennis in een speelse wedstrijd over koolhydraten.",
+    "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/apps/duel/index.html",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "quiz-firebase",
+    "name": "Live Diabetesquiz",
+    "description": "Organiseer een gezamenlijke diabetesquiz: de deelnemers antwoorden op hun gsm en de quizmaster bedient de quiz op computer.",
+    "url": "https://fredje4711.github.io/live-diabetes-quiz/",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": "Deelnemen op gsm. Organiseren op computer; groot scherm voor de zaal."
+  },
+  {
+    "id": "flashkaarten",
+    "name": "Mythen & Feiten",
+    "description": "Ontdek met duidelijke flashkaarten wat wel en niet klopt over diabetes.",
+    "url": "https://fredje4711.github.io/flashkaarten/",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "rijbewijs",
+    "name": "Rijbewijs & Diabetes",
+    "description": "Praktische informatie over diabetes, het rijbewijs en autorijden.",
+    "url": "https://fredje4711.github.io/rijbewijs/",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "voeding",
+    "name": "Voeding & Gezondheid",
+    "description": "Een uitgebreide tijdlijn door de geschiedenis van onze voeding.",
+    "url": "https://fredje4711.github.io/voeding_tijdlijn/",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "repo-presentaties_dlml",
+    "name": "Diabetes Liga — intropresentatie",
+    "description": "Bekijk de definitieve verenigingsvideo met stem en muziek, de andere MP4-versies of de PPTX/Canva-presentatie.",
+    "url": "intropresentatie.html",
+    "category": "media",
+    "device": "computer",
+    "deviceNote": "Voor gebruik op een computer of groot scherm."
+  },
+  {
+    "id": "repo-podcast-insuline-als-sleutel",
+    "name": "Podcast — Insuline als sleutel",
+    "description": "Luister naar een Nederlandstalige bespreking bij de video over honderd jaar insuline.",
+    "url": "https://fredje4711.github.io/podcast-insuline-als-sleutel/",
+    "category": "media",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "diabetes-hasselt",
+    "name": "Diabetes Hasselt — website",
+    "description": "Open de actuele website van Diabetes in Beweging Midden-Limburg, met activiteiten en informatie.",
+    "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/",
+    "category": "websites",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "dlml-jotform",
+    "name": "DLML Activiteiten-app",
+    "description": "Mobiele Jotform-app met het actuele activiteitenaanbod van DLML.",
+    "url": "https://eu.jotform.com/nl/app/243115564264353",
+    "category": "websites",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "repo-dlml_andre",
+    "name": "DLML — oudere website",
+    "description": "Een afzonderlijke website van de afdeling Midden-Limburg, met diabetesinformatie, activiteiten en oudere publicaties.",
+    "url": "https://fredje4711.github.io/dlml_andre/",
+    "category": "websites",
+    "device": "both",
+    "deviceNote": "Afzonderlijke oudere website van de afdeling."
+  },
+  {
+    "id": "dlml-vernieuwingssite",
+    "name": "DLML — vernieuwingswebsite",
+    "description": "Open de afzonderlijke vernieuwingswebsite van Diabetes Liga Midden-Limburg.",
+    "url": "https://fredje4711.github.io/dlml-nieuw/",
+    "category": "websites",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "risicotest-affiche",
+    "name": "Affiche bij de risicotest",
+    "description": "Bekijk of download de affiche bij de mobiele risicotest. Er is een PDF en een bewerkbaar PowerPointbestand.",
+    "url": "https://fredje4711.github.io/bevraging/risicotest/affiche.html",
+    "category": "hulpmiddelen",
+    "device": "both",
+    "deviceNote": "PDF bekijken op gsm of computer. Bewerken in PowerPoint op computer."
+  },
+  {
+    "id": "wifi-qr",
+    "name": "WiFi QR-codegenerator",
+    "description": "Maak een QR-code waarmee een telefoon snel met een wifinetwerk verbindt.",
+    "url": "https://fredje4711.github.io/WiFi-QR-Code-Generator/",
+    "category": "hulpmiddelen",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "space",
+    "name": "Space Squadron",
+    "description": "Bestuur je ruimteschip en verdedig je tegen vijandelijke formaties. Een spel voor toetsenbord of geschikte controller.",
+    "url": "https://fredje4711.github.io/space-squadron/",
+    "category": "spellen",
+    "device": "computer",
+    "deviceNote": "Speel met een toetsenbord op je computer of laptop."
+  }
+];
