@@ -38,11 +38,12 @@ window.CATALOGUS = [
   {
     "id": "scanner",
     "name": "Koolhydraten Scanner",
-    "description": "Gebruik een foto van je maaltijd, met extra tekst of spraak, om koolhydraten te laten schatten.",
+    "description": "Een maaltijdscanner als app voor je gsm. Maak een foto en voeg tekst of spraak toe om koolhydraten te laten schatten.",
     "url": "https://carbo-app.vercel.app/",
     "category": "gezondheid",
     "device": "phone",
-    "deviceNote": "Bedoeld voor installatie en gebruik op je gsm."
+    "deviceNote": "Installeer KH Scanner één keer op je gsm. Open hem daarna via het appicoon.",
+    "actionLabel": "Scanner installeren"
   },
   {
     "id": "risicotest",

@@ -24,7 +24,7 @@ if (typeof document !== 'undefined') {
     const label=app.device==='computer'?'Alleen computer':app.device==='phone'?'Vooral gsm':'Gsm en computer';
     const badge=el(app.device==='computer'?'button':'span','device-tag '+app.device,label),note=el('p','device-note',app.deviceNote);
     if(app.device==='computer'){badge.type='button';badge.setAttribute('aria-label','Uitleg: '+app.name+' alleen op computer');badge.addEventListener('click',()=>showComputerHelp(app,badge));}
-    const link=el('a','open-link','Toepassing openen');link.href=app.url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label',app.name+' openen — '+label);link.append(icon('M8 3h13v13H8ZM3 8h5M3 8v13h13v-5'));
+    const link=el('a','open-link',app.actionLabel || 'Toepassing openen');link.href=app.url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label',app.actionLabel ? app.name+' — '+app.actionLabel+' — '+label : app.name+' openen — '+label);link.append(icon('M8 3h13v13H8ZM3 8h5M3 8v13h13v-5'));
     const guard=event=>{
       const handheld=isHandheldDevice({userAgent:navigator.userAgent,mobile:navigator.userAgentData?.mobile,maxTouchPoints:navigator.maxTouchPoints||0,coarsePointer:matchMedia('(pointer: coarse)').matches,finePointer:matchMedia('(any-pointer: fine)').matches,smallScreen:matchMedia('(max-width: 767px)').matches});
       if(app.device==='computer' && handheld){event.preventDefault();showComputerHelp(app,link);}
