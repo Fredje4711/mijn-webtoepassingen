@@ -30,7 +30,7 @@ if (typeof document !== 'undefined') {
       if(app.device==='computer' && handheld){event.preventDefault();showComputerHelp(app,link);}
     };
     link.addEventListener('click',guard);link.addEventListener('auxclick',guard);
-    card.append(top,title,description,badge);if(app.deviceNote)card.append(note);card.append(link);host.append(card);cards.push({card,app,search:[app.name,app.description,categories[app.category]].join(' ').toLocaleLowerCase('nl')});
+    card.append(top);if(app.isNew){card.classList.add('newly-added');card.append(el('span','new-tag','Nieuw toegevoegd'));}card.append(title,description,badge);if(app.deviceNote)card.append(note);card.append(link);host.append(card);cards.push({card,app,search:[app.name,app.description,categories[app.category]].join(' ').toLocaleLowerCase('nl')});
   }
   function filter(){const term=search.value.trim().toLocaleLowerCase('nl');let count=0;for(const c of cards){c.card.hidden=!(c.search.includes(term)&&(category.value==='all'||category.value===c.app.category)&&(device.value==='all'||device.value===c.app.device));if(!c.card.hidden)count++;}document.querySelector('#count').textContent=count+' '+(count===1?'toepassing':'toepassingen');document.querySelector('#empty').hidden=count>0;}
   search.addEventListener('input',filter);category.addEventListener('change',filter);device.addEventListener('change',filter);filter();

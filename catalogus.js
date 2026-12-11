@@ -223,7 +223,8 @@ window.CATALOGUS = [
     "url": "toepassingen/standvideo/",
     "category": "media",
     "device": "both",
-    "deviceNote": ""
+    "deviceNote": "",
+    "isNew": true
   },
   {
     "id": "beeld-dena",
@@ -232,7 +233,8 @@ window.CATALOGUS = [
     "url": "toepassingen/gesproken-voorbeeld/",
     "category": "media",
     "device": "both",
-    "deviceNote": ""
+    "deviceNote": "",
+    "isNew": true
   },
   {
     "id": "beeld-uitleg",
@@ -241,7 +243,8 @@ window.CATALOGUS = [
     "url": "toepassingen/diabetes-uitleg/",
     "category": "kennis",
     "device": "both",
-    "deviceNote": ""
+    "deviceNote": "",
+    "isNew": true
   },
   {
     "id": "rundvlees",
@@ -250,7 +253,8 @@ window.CATALOGUS = [
     "url": "toepassingen/rundvleesgids/",
     "category": "kennis",
     "device": "both",
-    "deviceNote": ""
+    "deviceNote": "",
+    "isNew": true
   },
   {
     "id": "betaal-qr",
@@ -259,7 +263,8 @@ window.CATALOGUS = [
     "url": "toepassingen/betaal-qr/",
     "category": "hulpmiddelen",
     "device": "both",
-    "deviceNote": "Controleer rekeningnummer, naam en bedrag vóór gebruik."
+    "deviceNote": "Controleer rekeningnummer, naam en bedrag vóór gebruik.",
+    "isNew": true
   },
   {
     "id": "repo-belgie_evolutie",
@@ -268,6 +273,7 @@ window.CATALOGUS = [
     "url": "https://fredje4711.github.io/belgie_evolutie/iframe%20versie/",
     "category": "gezondheid",
     "device": "both",
-    "deviceNote": ""
+    "deviceNote": "",
+    "isNew": true
   }
 ];
