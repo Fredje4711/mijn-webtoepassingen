@@ -16,13 +16,23 @@ Website: https://fredje4711.github.io/mijn-webtoepassingen/
 
 Het overzicht gebruikt gewone HTML, CSS en JavaScript. Er is geen installatie
 of bouwstap nodig. GitHub Pages publiceert de hoofdmap van branch `main`.
-De toepassingen en video's blijven op hun bestaande adressen staan.
+De meeste toepassingen en video's blijven op hun bestaande adressen staan.
+De map `toepassingen/` bevat vijf zelfstandige bezoekersversies; de standvideo
+wordt vanaf het bestaande openbare adres afgespeeld.
 
 ## Later op Easyhost
 
-Dezelfde zes websitebestanden kunnen later in de webmap van een eigen
+De websitebestanden, inclusief de map `toepassingen/`, kunnen later in de webmap van een eigen
 hostingpakket worden geplaatst. De onderlinge links zijn relatief. Een eigen
 domeinnaam wordt pas ingesteld wanneer die beschikbaar is. Er is nu geen
 Easyhost-account of domein gekoppeld.
 
 Apparaatherkenning geeft een gebruiksmelding en is geen toegangsbeveiliging.
+
+## Aanvullingen van 11 december 2026
+
+30 tegels. Toegevoegd: standvideo 1 op 10, gesproken voorbeeld Dena, interactieve
+diabetesuitleg, rundvleesgids, betaal-QR en het bestaande cijferdashboard.
+De 1-op-12-versie en interne werkaantekeningen zijn niet overgenomen.
+Rekeninggegevens voor de betaal-QR worden door de bezoeker zelf ingevuld;
+de gepubliceerde pagina bevat geen ingevulde rekening of testbetaling.

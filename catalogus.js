@@ -215,5 +215,59 @@ window.CATALOGUS = [
     "category": "spellen",
     "device": "computer",
     "deviceNote": "Speel met een toetsenbord op je computer of laptop."
+  },
+  {
+    "id": "stand-videos",
+    "name": "Diabetes — standvideo 1 op 10",
+    "description": "Bekijk de standvideo over diabetes, met gesproken uitleg.",
+    "url": "toepassingen/standvideo/",
+    "category": "media",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "beeld-dena",
+    "name": "Diabetes in beeld — gesproken voorbeeld",
+    "description": "Een gesproken en bewegend voorbeeld over insuline en glucoseopname, met de Vlaamse stem Dena.",
+    "url": "toepassingen/gesproken-voorbeeld/",
+    "category": "media",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "beeld-uitleg",
+    "name": "Diabetes in beeld — interactieve uitleg",
+    "description": "Ontdek in kleine stappen hoe voeding, glucose en insuline samenwerken. Met beelden en verdiepende uitleg.",
+    "url": "toepassingen/diabetes-uitleg/",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "rundvlees",
+    "name": "Rundvlees in Vlaanderen",
+    "description": "Klik op een zone van het rund of zoek in 45 vleesstukken en hun Vlaamse en internationale namen.",
+    "url": "toepassingen/rundvleesgids/",
+    "category": "kennis",
+    "device": "both",
+    "deviceNote": ""
+  },
+  {
+    "id": "betaal-qr",
+    "name": "DLML — betaal-QR generator",
+    "description": "Maak betaalcodes voor overschrijvingen, met een bedrag en mededeling. Download of druk de kaarten af.",
+    "url": "toepassingen/betaal-qr/",
+    "category": "hulpmiddelen",
+    "device": "both",
+    "deviceNote": "Controleer rekeningnummer, naam en bedrag vóór gebruik."
+  },
+  {
+    "id": "repo-belgie_evolutie",
+    "name": "Diabetescijfers België en Limburg",
+    "description": "Verken de evolutie van diabetesregistraties tussen 2013 en 2023 op kaarten van provincies en Limburgse gemeenten.",
+    "url": "https://fredje4711.github.io/belgie_evolutie/iframe%20versie/",
+    "category": "gezondheid",
+    "device": "both",
+    "deviceNote": ""
   }
 ];

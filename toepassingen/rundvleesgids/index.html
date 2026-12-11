@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Rundvlees in Vlaanderen – courante namen</title>
+    <style>
+      :root {
+        --b:#1678a5;
+        --d:#0d5e84;
+        --bg:#f5f7f9;
+        --line:#d8e2e7
+      }
+      * {
+        box-sizing:border-box
+      }
+      body {
+        margin:0;
+        font-family:Arial,Helvetica,sans-serif;
+        background:var(--bg);
+        color:#17242c;
+        line-height:1.5
+      }
+      .wrap {
+        max-width:1100px;
+        margin:auto
+      }
+      header {
+        background:linear-gradient(135deg,var(--d),var(--b));
+        color:#fff;
+        padding:30px 18px
+      }
+      h1 {
+        margin:0 0 8px;
+        font-size:clamp(28px,4vw,44px)
+      }
+      header p {
+        max-width:900px;
+        margin:0
+      }
+      .note {
+        margin-top:16px;
+        padding:12px 14px;
+        border:1px solid #ffffff55;
+        border-radius:10px;
+        background:#ffffff18
+      }
+      main {
+        padding:20px 15px 50px
+      }
+      .toolbar {
+        position:sticky;
+        top:0;
+        background:#f5f7f9f5;
+        padding:10px 0;
+        z-index:3
+      }
+      input {
+        width:100%;
+        padding:12px 14px;
+        border:1px solid #b9c7cf;
+        border-radius:10px;
+        font-size:16px
+      }
+      .counter {
+        font-size:14px;
+        color:#60717a;
+        margin:6px 2px
+      }
+      h2 {
+        margin:28px 0 10px;
+        border-bottom:2px solid var(--b);
+        padding-bottom:5px
+      }
+      .grid {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:12px
+      }
+      .card {
+        display:flex;
+        gap:12px;
+        background:#fff;
+        border:1px solid var(--line);
+        border-radius:12px;
+        padding:14px
+      }
+      .num {
+        flex:0 0 40px;
+        height:40px;
+        border-radius:50%;
+        display:grid;
+        place-items:center;
+        background:#e9f5fa;
+        color:var(--d);
+        font-weight:800
+      }
+      .body {
+        min-width:0
+      }
+      .body h3 {
+        margin:0;
+        font-size:20px
+      }
+      .body p {
+        margin:7px 0;
+        font-size:14.5px
+      }
+      .photo {
+        display:inline-block;
+        margin-top:4px;
+        padding:8px 10px;
+        border-radius:8px;
+        background:#e9f5fa;
+        border:1px solid #c4e1ee;
+        color:#075d84;
+        font-weight:700;
+        text-decoration:none
+      }
+      .photo:hover {
+        text-decoration:underline
+      }
+      .hidden {
+        display:none!important
+      }
+      .sources {
+        margin-top:32px;
+        background:#fff;
+        border:1px solid var(--line);
+        border-radius:12px;
+        padding:16px
+      }
+      .sources a {
+        color:#075d84
+      }
+      @media(max-width:760px) {
+        .grid {
+          grid-template-columns:1fr
+        }
+      }
+      .international {
+        background:#f6f1e8;
+        border-left:3px solid #b9822b;
+        padding:6px 8px;
+        border-radius:5px
+      }
+      .shopnames {
+        border-left:5px solid #b9822b
+      }
+      .site-nav {
+        display:flex;
+        gap:10px;
+        flex-wrap:wrap;
+        margin-top:18px
+      }
+      .site-nav a {
+        color:#fff;
+        text-decoration:none;
+        font-weight:700;
+        border:1px solid #ffffff66;
+        border-radius:999px;
+        padding:8px 14px
+      }
+      .site-nav a:hover {
+        background:#ffffff1a
+      }
+      .hero-cow {
+        position:relative;
+        margin-top:18px;
+        height:280px;
+        overflow:hidden;
+        border-radius:16px;
+        border:1px solid #ffffff55;
+        box-shadow:0 16px 40px #07384f55
+      }
+      .hero-cow img {
+        display:block;
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        object-position:center 54%
+      }
+      .hero-cow::after {
+        content:"Belgisch rund — van hoofdzone tot herkenbaar deelstuk";
+        position:absolute;
+        left:20px;
+        bottom:18px;
+        padding:9px 13px;
+        border-radius:8px;
+        background:#082f41d9;
+        color:#fff;
+        font-weight:800
+      }
+      .atlas-map {
+        scroll-margin-top:82px;
+        background:#fff;
+        border:1px solid var(--line);
+        border-radius:16px;
+        padding:20px;
+        margin:0 0 24px
+      }
+      .atlas-map-head {
+        display:flex;
+        align-items:end;
+        justify-content:space-between;
+        gap:20px;
+        margin-bottom:16px
+      }
+      .atlas-map h2 {
+        border:0;
+        margin:0;
+        padding:0;
+        font-size:30px
+      }
+      .atlas-map-head p {
+        max-width:720px;
+        margin:4px 0 0;
+        color:#50636d
+      }
+      .map-layout {
+        display:grid;
+        grid-template-columns:minmax(0,1fr) 350px;
+        gap:18px;
+        align-items:stretch
+      }
+      .cow-stage {
+        width:100%;
+        align-self:start;
+        min-width:0;
+        position:relative;
+        background:#e6ead9;
+        border:1px solid #cbd5bc;
+        border-radius:14px;
+        overflow:hidden;
+        aspect-ratio:3/2
+      }
+      .cow-stage>img {
+        display:block;
+        width:100%;
+        height:100%;
+        object-fit:cover
+      }
+      .cow-stage>.zone-overlay {
+        position:absolute;
+        inset:0;
+        width:100%;
+        height:100%
+      }
+      .zone-overlay .cow-zone {
+        fill:#159ac0;
+        fill-opacity:.15;
+        stroke:#0d5e84;
+        stroke-width:3;
+        vector-effect:non-scaling-stroke;
+        cursor:pointer;
+        transition:fill-opacity .15s,stroke-width .15s
+      }
+      .zone-overlay .cow-zone:hover,.zone-overlay .cow-zone:focus {
+        fill-opacity:.31;
+        stroke-width:5;
+        outline:none
+      }
+      .zone-overlay .cow-zone.active {
+        fill:#f2b84b;
+        fill-opacity:.46;
+        stroke:#5b3b00;
+        stroke-width:6
+      }
+      .zone-overlay .internal-zone {
+        fill:#f4cb59;
+        fill-opacity:.3;
+        stroke-dasharray:12 8
+      }
+      .zone-overlay .cow-label {
+        font:800 28px Arial,sans-serif;
+        fill:#0a3544;
+        paint-order:stroke;
+        stroke:#f7f7ee;
+        stroke-width:7;
+        stroke-linejoin:round;
+        pointer-events:none;
+        text-anchor:middle
+      }
+      .zone-overlay .cow-label.small {
+        font-size:23px
+      }
+      .map-side {
+        min-width:0;
+        display:flex;
+        flex-direction:column;
+        background:#0d5e84;
+        color:#fff;
+        border-radius:14px;
+        padding:18px
+      }
+      .map-side .eyebrow {
+        font-size:13px;
+        letter-spacing:.1em;
+        text-transform:uppercase;
+        color:#bde6f7;
+        font-weight:800
+      }
+      .map-side h3 {
+        font-size:28px;
+        line-height:1.15;
+        margin:6px 0 10px
+      }
+      .map-side p {
+        margin:0 0 13px
+      }
+      .zone-names {
+        font-weight:700;
+        background:#ffffff12;
+        border-radius:9px;
+        padding:11px
+      }
+      .zone-actions {
+        display:flex;
+        flex-wrap:wrap;
+        gap:7px;
+        margin-top:auto;
+        padding-top:14px
+      }
+      .zone-button {
+        border:1px solid #ffffff88;
+        color:#fff;
+        background:transparent;
+        border-radius:999px;
+        padding:7px 10px;
+        font-weight:700;
+        cursor:pointer
+      }
+      .zone-button:hover,.zone-button.active {
+        background:#fff;
+        color:#0d5e84
+      }
+      .show-all {
+        width:100%;
+        margin-top:9px;
+        background:#f4c95d;
+        border:0;
+        color:#17323c;
+        border-radius:9px;
+        padding:10px;
+        font-size:15px;
+        font-weight:800;
+        cursor:pointer
+      }
+      .toolbar {
+        scroll-margin-top:10px
+      }
+      .toolbar-label {
+        display:block;
+        font-weight:800;
+        margin-bottom:7px;
+        font-size:18px
+      }
+      .active-filter {
+        display:none;
+        margin:5px 0 10px;
+        padding:8px 11px;
+        border-radius:8px;
+        background:#e7f4fa;
+        color:#0d5e84;
+        font-weight:700
+      }
+      .active-filter.visible {
+        display:block
+      }
+      .card {
+        transition:border-color .15s,box-shadow .15s
+      }
+      .card:hover {
+        border-color:#82bed8;
+        box-shadow:0 5px 18px #0d5e8412
+      }
+      .sources {
+        scroll-margin-top:82px
+      }
+      @media(max-width:900px) {
+        .map-layout {
+          grid-template-columns:1fr
+        }
+        .hero-cow {
+          height:230px
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <h1>Rundvlees in Vlaanderen</h1>
+        <p>De grote naam is zoveel mogelijk de benaming die een gewone Vlaamse koper op toonbank, verpakking, webshop of restaurantkaart kan herkennen. Klassieke slagerstermen staan eronder bij <strong>“Wordt ook genoemd”</strong>.</p>
+        <div class="note"><strong>Afbakening:</strong> geen orgaanvlees en geen bereidingen zoals americain préparé, gehakt, hamburger of steak tartaar. Engelse termen krijgen alleen een hoofdplaats als ze ook in Vlaanderen echt ingeburgerd zijn, zoals ribeye, T-bone of tomahawk.</div>
+        <div class="hero-cow" aria-label="Belgisch rund in zijaanzicht"><img src="./images/belgisch-rund-zijaanzicht.png" alt="Belgisch rund in een weidelandschap, volledig in zijaanzicht"/></div>
+        <nav class="site-nav" aria-label="Hoofdnavigatie"><a href="#koe-atlas">Interactieve koe</a><a href="#namen">Alle vleesnamen</a><a href="#bronnen">Bronnen</a></nav>
+      </div>
+    </header>
+    <main>
+      <div class="wrap">
+        <section class="atlas-map" id="koe-atlas">
+          <div class="atlas-map-head">
+            <div>
+              <h2>Van plaats op het rund naar de courante naam</h2>
+              <p>Klik rechtstreeks op een gekleurde zone van de echte koe. Daaronder verschijnen alle bijbehorende Vlaamse namen en snijvormen.</p>
+            </div>
+          </div>
+          <div class="map-layout">
+            <div class="cow-stage"><img src="./images/belgisch-witblauw-atlas-v2.png" alt="Gedetailleerde illustratie van een Belgisch rund in volledig zijaanzicht"/>
+              <svg class="zone-overlay" viewBox="0 0 1536 1024" role="img" aria-label="Aanklikbare vleeszones bovenop het rund">
+                <path class="cow-zone" data-zone-shape="nek" d="M155 190 L385 155 L460 270 L455 555 L250 610 L145 420 Z"/>
+                <path class="cow-zone" data-zone-shape="schouder" d="M380 160 L640 155 L665 625 L450 650 L455 280 Z"/>
+                <path class="cow-zone" data-zone-shape="rib" d="M625 150 L885 145 L875 405 L655 430 Z"/>
+                <path class="cow-zone" data-zone-shape="lende" d="M870 145 L1135 155 L1130 415 L875 405 Z"/>
+                <path class="cow-zone" data-zone-shape="bil" d="M1120 155 L1405 210 L1435 510 L1300 650 L1100 575 L1130 415 Z"/>
+                <path class="cow-zone" data-zone-shape="buik" d="M650 415 L1130 410 L1100 650 L680 650 Z"/>
+                <path class="cow-zone" data-zone-shape="borst" d="M250 500 L660 420 L680 650 L440 700 L255 610 Z"/>
+                <path class="cow-zone" data-zone-shape="schenkel" d="M445 635 L615 625 L600 920 L465 920 Z M1120 590 L1295 610 L1260 925 L1125 925 Z"/>
+                <path class="cow-zone internal-zone" data-zone-shape="filet" d="M790 370 C875 340 1010 342 1090 372 L1055 440 C955 418 865 420 805 452 Z"/>
+                <text class="cow-label small" x="310" y="390">NEK</text>
+                <text class="cow-label" x="545" y="365">SCHOUDER</text>
+                <text class="cow-label" x="760" y="265">RIB</text>
+                <text class="cow-label" x="1010" y="265">LENDE</text>
+                <text class="cow-label" x="1260" y="390">BIL</text>
+                <text class="cow-label" x="890" y="560">BUIK / FLANK</text>
+                <text class="cow-label" x="465" y="570">BORST</text>
+                <text class="cow-label small" x="935" y="405">FILET PUR</text>
+                <text class="cow-label small" x="1195" y="785">SCHENKEL</text>
+              </svg>
+            </div>
+            <aside class="map-side" aria-live="polite"><span class="eyebrow">Gekozen hoofdzone</span>
+              <h3 id="zone-title">Kies een zone op de koe</h3>
+              <p id="zone-description">De vlakken volgen de zichtbare koe en lopen door tot de bovenkant van de rug. Filet pur is gestippeld omdat deze spier inwendig ligt.</p>
+              <div class="zone-names" id="zone-names">Na een klik ziet u hier de belangrijkste namen uit die zone.</div>
+              <div class="zone-actions"><button class="zone-button" data-zone-button="filet" type="button">Filet pur & porties</button><button class="zone-button" data-zone-button="rib" type="button">Rib & zesrib</button><button class="zone-button" data-zone-button="lende" type="button">Lende & rug</button><button class="zone-button" data-zone-button="bil" type="button">Achterkwartier & bil</button><button class="zone-button" data-zone-button="schouder" type="button">Schouder & voorkwartier</button><button class="zone-button" data-zone-button="nek" type="button">Nek & voorste rib</button><button class="zone-button" data-zone-button="buik" type="button">Buik, flank & middenrif</button><button class="zone-button" data-zone-button="borst" type="button">Borst & onderste ribben</button><button class="zone-button" data-zone-button="schenkel" type="button">Schenkel</button></div>
+              <button class="show-all" id="show-all" type="button">Toon opnieuw alle 45 stukken</button></aside>
+          </div>
+        </section>
+        <div class="toolbar" id="namen"><label class="toolbar-label" for="q">Zoek in alle Vlaamse en internationale namen</label>
+          <div class="active-filter" id="active-filter"></div>
+          <input id="q" placeholder="Zoek bv. ribeye, slagersbiefstuk, picanha, bil…" type="search"/>
+          <div class="counter"><span id="count">45</span> van 45 stukken zichtbaar</div>
+        </div>
+        <section class="section">
+          <h2>Rug &amp; lende</h2>
+          <div class="grid">
+            <article class="card" data-search="filet pur runderhaas, ossenhaas tenderloin waar in het rund: binnenzijde van de rug/lende, langs de lendenwervels." data-zone="filet">
+              <div class="num">1</div>
+              <div class="body">
+                <h3>Filet pur</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> runderhaas, ossenhaas</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> tenderloin</p>
+                <p><strong>Waar in het rund:</strong> Binnenzijde van de rug/lende, langs de lendenwervels.</p>
+                <a class="photo" href="https://butchery.be/steaks/ossenhaas-tournedos.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="chateaubriand dik stuk van filet pur / ossenhaas chateaubriand (ook internationaal gebruikt) waar in het rund: uit het dikke gedeelte van de filet pur." data-zone="filet">
+              <div class="num">2</div>
+              <div class="body">
+                <h3>Chateaubriand</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> dik stuk van filet pur / ossenhaas</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> chateaubriand (ook internationaal gebruikt)</p>
+                <p><strong>Waar in het rund:</strong> Uit het dikke gedeelte van de filet pur.</p>
+                <a class="photo" href="https://butchery.be/steaks/ossenhaas-tournedos/chateaubriand.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="tournedos medaillon van filet pur, ossenhaasmedaillon tournedos (ook internationaal gebruikt) waar in het rund: uit het midden van de filet pur." data-zone="filet">
+              <div class="num">3</div>
+              <div class="body">
+                <h3>Tournedos</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> medaillon van filet pur, ossenhaasmedaillon</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> tournedos (ook internationaal gebruikt)</p>
+                <p><strong>Waar in het rund:</strong> Uit het midden van de filet pur.</p>
+                <a class="photo" href="https://butchery.be/steaks/ossenhaas-tournedos/tournedos.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="ribeye rib-eye, rib eye ribeye waar in het rund: bovenste rug, uit het ribgedeelte vóór de lende; zonder bot." data-zone="rib">
+              <div class="num">4</div>
+              <div class="body">
+                <h3>Ribeye</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> rib-eye, rib eye</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> ribeye</p>
+                <p><strong>Waar in het rund:</strong> Bovenste rug, uit het ribgedeelte vóór de lende; zonder bot.</p>
+                <a class="photo" href="https://butchery.be/rib-eye-roast-black-angus-usa.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="entrecote entrecôte entrecote / rib steak (terminologie verschilt per land) waar in het rund: uit de rug/lende, doorgaans zonder bot en met een duidelijke vetrand." data-zone="lende">
+              <div class="num">5</div>
+              <div class="body">
+                <h3>Entrecote</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> entrecôte</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> entrecote / rib steak (terminologie verschilt per land)</p>
+                <p><strong>Waar in het rund:</strong> Uit de rug/lende, doorgaans zonder bot en met een duidelijke vetrand.</p>
+                <a class="photo" href="https://butchery.be/steaks/entrecote/entrecote.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="côte à l'os entrecote met been bone-in rib steak / bone-in ribeye waar in het rund: uit het rib-/lendegedeelte van de rug, met bot eraan." data-zone="rib">
+              <div class="num">6</div>
+              <div class="body">
+                <h3>Côte à l'os</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> entrecote met been</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> bone-in rib steak / bone-in ribeye</p>
+                <p><strong>Waar in het rund:</strong> Uit het rib-/lendegedeelte van de rug, met bot eraan.</p>
+                <a class="photo" href="https://butchery.be/steaks/bone-in-steaks/cote-a-los.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="côte de boeuf dikke ribsteak met been bone-in ribeye / rib steak waar in het rund: uit het ribgedeelte van de rug; dikke snede met ribbeen." data-zone="rib">
+              <div class="num">7</div>
+              <div class="body">
+                <h3>Côte de boeuf</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> dikke ribsteak met been</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> bone-in ribeye / rib steak</p>
+                <p><strong>Waar in het rund:</strong> Uit het ribgedeelte van de rug; dikke snede met ribbeen.</p>
+                <a class="photo" href="https://butchery.be/steaks/bone-in-steaks/cote-de-boeuf.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="tomahawk ribeye met lang been tomahawk steak waar in het rund: ribgedeelte; dikke ribeye met een lang schoongemaakt ribbeen." data-zone="rib">
+              <div class="num">8</div>
+              <div class="body">
+                <h3>Tomahawk</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> ribeye met lang been</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> tomahawk steak</p>
+                <p><strong>Waar in het rund:</strong> Ribgedeelte; dikke ribeye met een lang schoongemaakt ribbeen.</p>
+                <a class="photo" href="https://butchery.be/steaks/bone-in-steaks/tomahawk-cowboysteak.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="t-bone steak t-bone t-bone steak waar in het rund: achterste rug/lende; t-vormig bot, lendevlees aan één kant en filet pur aan de andere." data-zone="lende">
+              <div class="num">9</div>
+              <div class="body">
+                <h3>T-bone steak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> T-bone</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> T-bone steak</p>
+                <p><strong>Waar in het rund:</strong> Achterste rug/lende; T-vormig bot, lendevlees aan één kant en filet pur aan de andere.</p>
+                <a class="photo" href="https://butchery.be/steaks/bone-in-steaks/t-bone-porterhouse.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="porterhouse steak grote t-bone porterhouse steak waar in het rund: zelfde lendezone als t-bone, maar met een groter stuk filet pur." data-zone="lende">
+              <div class="num">10</div>
+              <div class="body">
+                <h3>Porterhouse steak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> grote T-bone</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> porterhouse steak</p>
+                <p><strong>Waar in het rund:</strong> Zelfde lendezone als T-bone, maar met een groter stuk filet pur.</p>
+                <a class="photo" href="https://butchery.be/steaks/bone-in-steaks/t-bone-porterhouse.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="dunne lende contrefilet striploin; strip steak; new york strip waar in het rund: bovenste achterrug, tussen ribgedeelte en bil." data-zone="lende">
+              <div class="num">11</div>
+              <div class="body">
+                <h3>Dunne lende</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> contrefilet</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> striploin; strip steak; New York strip</p>
+                <p><strong>Waar in het rund:</strong> Bovenste achterrug, tussen ribgedeelte en bil.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="tussenrib / zesrib ribstuk, engelse zesrib; uit dit gebied wordt onder meer entrecote gesneden rib section / rib roast (snijwijze verschilt) waar in het rund: bovenste rug rond de voorste ribben, vlak vóór de lende." data-zone="rib">
+              <div class="num">12</div>
+              <div class="body">
+                <h3>Tussenrib / zesrib</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> ribstuk, Engelse zesrib; uit dit gebied wordt onder meer entrecote gesneden</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> rib section / rib roast (snijwijze verschilt)</p>
+                <p><strong>Waar in het rund:</strong> Bovenste rug rond de voorste ribben, vlak vóór de lende.</p>
+                <a class="photo" href="https://www.slagers-vlaanderen.be/voeding/rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="rumsteak rumsteak rump steak waar in het rund: overgang van achterste lende naar heup/bil." data-zone="lende">
+              <div class="num">13</div>
+              <div class="body">
+                <h3>Rumsteak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> rumsteak</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> rump steak</p>
+                <p><strong>Waar in het rund:</strong> Overgang van achterste lende naar heup/bil.</p>
+                <a class="photo" href="https://www.carrefour.be/nl/vlees-en-vis/vlees/rundvlees" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+          </div>
+          <p>Voor de Koreaanse versnijding is gecontroleerd dat LA Galbi/Kalbi dun dwars over de ribbotten wordt gezaagd; dit is de flanken-cut van beef short ribs.</p>
+        </section>
+        <section class="section">
+          <h2>Achterkwartier &amp; bil</h2>
+          <div class="grid">
+            <article class="card" data-search="picanha staartstuk picanha; rump cap / sirloin cap waar in het rund: bovenste achterzijde van heup/bil, meestal met vetkap." data-zone="bil">
+              <div class="num">14</div>
+              <div class="body">
+                <h3>Picanha</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> staartstuk</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> picanha; rump cap / sirloin cap</p>
+                <p><strong>Waar in het rund:</strong> Bovenste achterzijde van heup/bil, meestal met vetkap.</p>
+                <a class="photo" href="https://butchery.be/steaks/picanha.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="liesstuk / ezeltje tri-tip tri-tip waar in het rund: driehoekige spier aan de onderzijde van lende/heup." data-zone="bil">
+              <div class="num">15</div>
+              <div class="body">
+                <h3>Liesstuk / ezeltje</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> tri-tip</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> tri-tip</p>
+                <p><strong>Waar in het rund:</strong> Driehoekige spier aan de onderzijde van lende/heup.</p>
+                <a class="photo" href="https://butchery.be/sunday-roast/rund/tri-tip-roast.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="kogelbiefstuk kogel, deel van het groothoofd knuckle steak / sirloin tip (niet exact één-op-één) waar in het rund: uit de bil; een mals deel van het zogenoemde groothoofd." data-zone="bil">
+              <div class="num">16</div>
+              <div class="body">
+                <h3>Kogelbiefstuk</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> kogel, deel van het groothoofd</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> knuckle steak / sirloin tip (niet exact één-op-één)</p>
+                <p><strong>Waar in het rund:</strong> Uit de bil; een mals deel van het zogenoemde groothoofd.</p>
+                <a class="photo" href="https://www.slagers-vlaanderen.be/voeding/rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="biefstuk uit de bil groothoofd, delen van de tranche round / top round-terminologie verschilt per versnijding waar in het rund: uit een grote spiergroep van de achterbil; de koper ziet dit meestal als biefstuk/steak." data-zone="bil">
+              <div class="num">17</div>
+              <div class="body">
+                <h3>Biefstuk uit de bil</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> groothoofd, delen van de tranche</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> round / top round-terminologie verschilt per versnijding</p>
+                <p><strong>Waar in het rund:</strong> Uit een grote spiergroep van de achterbil; de koper ziet dit meestal als biefstuk/steak.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="biefstuk uit de dikke bil dikke bil, zwarte plek, zwarte vlek round-terminologie verschilt per versnijding waar in het rund: uit de grote spiermassa van de achterbil." data-zone="bil">
+              <div class="num">18</div>
+              <div class="body">
+                <h3>Biefstuk uit de dikke bil</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> dikke bil, zwarte plek, zwarte vlek</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> round-terminologie verschilt per versnijding</p>
+                <p><strong>Waar in het rund:</strong> Uit de grote spiermassa van de achterbil.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="biefstuk uit de kleine bil kleinhoofd round-terminologie verschilt per versnijding waar in het rund: uit een mals deel van de achterbil nabij de lende." data-zone="bil">
+              <div class="num">19</div>
+              <div class="body">
+                <h3>Biefstuk uit de kleine bil</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> kleinhoofd</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> round-terminologie verschilt per versnijding</p>
+                <p><strong>Waar in het rund:</strong> Uit een mals deel van de achterbil nabij de lende.</p>
+                <a class="photo" href="https://www.slagers-vlaanderen.be/voeding/rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="steak uit de platte bil platte bil outside round / bottom round (niet altijd exact één-op-één) waar in het rund: uit de buitenzijde van de achterbil." data-zone="bil">
+              <div class="num">20</div>
+              <div class="body">
+                <h3>Steak uit de platte bil</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> platte bil</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> outside round / bottom round (niet altijd exact één-op-één)</p>
+                <p><strong>Waar in het rund:</strong> Uit de buitenzijde van de achterbil.</p>
+                <a class="photo" href="https://www.slagers-vlaanderen.be/voeding/rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="filet d'anvers spier van de platte bil geen vaste courante amerikaanse één-op-éénnaam waar in het rund: lange spier uit de platte bil; niet te verwarren met filet pur." data-zone="bil">
+              <div class="num">21</div>
+              <div class="body">
+                <h3>Filet d'Anvers</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> spier van de platte bil</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> geen vaste courante Amerikaanse één-op-éénnaam</p>
+                <p><strong>Waar in het rund:</strong> Lange spier uit de platte bil; niet te verwarren met filet pur.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="driehoeksteak naaldje, driehoekje, bavette d’aloyau verschilt per internationaal versnijdingssysteem waar in het rund: klein driehoekig stuk uit achterkwartier/bilgebied." data-zone="bil">
+              <div class="num">22</div>
+              <div class="body">
+                <h3>Driehoeksteak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> naaldje, driehoekje, bavette d’aloyau</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> verschilt per internationaal versnijdingssysteem</p>
+                <p><strong>Waar in het rund:</strong> Klein driehoekig stuk uit achterkwartier/bilgebied.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="gepelde biefstuk uit de bil peeseind, pelé royal eye of round / round-cutterminologie kan verschillen waar in het rund: onderste/achterste deel van de bil, richting schenkel; na verwijderen van pezen geschikt als biefstuk." data-zone="bil">
+              <div class="num">23</div>
+              <div class="body">
+                <h3>Gepelde biefstuk uit de bil</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> peeseind, pelé royal</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> eye of round / round-cutterminologie kan verschillen</p>
+                <p><strong>Waar in het rund:</strong> Onderste/achterste deel van de bil, richting schenkel; na verwijderen van pezen geschikt als biefstuk.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="slagersbiefstuk spinnenweb, spinnekop, araignée spider steak / oyster steak waar in het rund: klein, smaakvol spiertje rond bekken/heup; traditioneel een stuk dat de slager vaak zelf hield." data-zone="bil">
+              <div class="num">24</div>
+              <div class="body">
+                <h3>Slagersbiefstuk</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> spinnenweb, spinnekop, araignée</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> spider steak / oyster steak</p>
+                <p><strong>Waar in het rund:</strong> Klein, smaakvol spiertje rond bekken/heup; traditioneel een stuk dat de slager vaak zelf hield.</p>
+                <a class="photo" href="https://www.slagers-vlaanderen.be/voeding/rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+          </div>
+        </section>
+        <section class="section">
+          <h2>Schouder &amp; voorkwartier</h2>
+          <div class="grid">
+            <article class="card" data-search="diamanthaas jodenhaas, schouderhaas shoulder tender; teres major waar in het rund: aan de binnenzijde van het schouderblad." data-zone="schouder">
+              <div class="num">25</div>
+              <div class="body">
+                <h3>Diamanthaas</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> jodenhaas, schouderhaas</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> shoulder tender; teres major</p>
+                <p><strong>Waar in het rund:</strong> Aan de binnenzijde van het schouderblad.</p>
+                <a class="photo" href="https://butchery.be/steaks/special-steaks/diamanthaas-jodenhaas.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="flat iron steak — flat iron steak; top blade steak waar in het rund: uit het schouderblad, nadat de harde centrale pees verwijderd is." data-zone="schouder">
+              <div class="num">26</div>
+              <div class="body">
+                <h3>Flat iron steak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> —</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> flat iron steak; top blade steak</p>
+                <p><strong>Waar in het rund:</strong> Uit het schouderblad, nadat de harde centrale pees verwijderd is.</p>
+                <a class="photo" href="https://butchery.be/steaks/special-steaks/flat-iron-steak.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="denver steak — denver steak / denver cut waar in het rund: uit de schouder/chuck, onder het schouderblad." data-zone="schouder">
+              <div class="num">27</div>
+              <div class="body">
+                <h3>Denver steak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> —</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> Denver steak / Denver cut</p>
+                <p><strong>Waar in het rund:</strong> Uit de schouder/chuck, onder het schouderblad.</p>
+                <a class="photo" href="https://butchery.be/steaks/special-steaks/denver-steak.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="chuck eye steak — chuck eye steak waar in het rund: voorste rug/schouder, in het verlengde van de ribeye." data-zone="schouder">
+              <div class="num">28</div>
+              <div class="body">
+                <h3>Chuck eye steak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> —</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> chuck eye steak</p>
+                <p><strong>Waar in het rund:</strong> Voorste rug/schouder, in het verlengde van de ribeye.</p>
+                <a class="photo" href="https://butchery.be/steaks/special-steaks/chuck-eye-steak.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="schoudersteak bal van de schouder, macreuse à bifteck shoulder steak / chuck shoulder steak waar in het rund: ronde, relatief malse spier uit de schouder." data-zone="schouder">
+              <div class="num">29</div>
+              <div class="body">
+                <h3>Schoudersteak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> bal van de schouder, macreuse à bifteck</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> shoulder steak / chuck shoulder steak</p>
+                <p><strong>Waar in het rund:</strong> Ronde, relatief malse spier uit de schouder.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="schouderbladsteak klein zenuwstuk, paleron blade steak / chuck blade (snijwijze verschilt) waar in het rund: uit de schouderbladzone." data-zone="schouder">
+              <div class="num">30</div>
+              <div class="body">
+                <h3>Schouderbladsteak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> klein zenuwstuk, paleron</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> blade steak / chuck blade (snijwijze verschilt)</p>
+                <p><strong>Waar in het rund:</strong> Uit de schouderbladzone.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="rundvlees uit de schouder groot zenuwstuk, macreuse à pot-au-feu chuck / shoulder cut (geen exacte één-op-éénnaam) waar in het rund: grote spier uit het schouder-/voorbeencomplex." data-zone="schouder">
+              <div class="num">31</div>
+              <div class="body">
+                <h3>Rundvlees uit de schouder</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> groot zenuwstuk, macreuse à pot-au-feu</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> chuck / shoulder cut (geen exacte één-op-éénnaam)</p>
+                <p><strong>Waar in het rund:</strong> Grote spier uit het schouder-/voorbeencomplex.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="valse filet jumeau à bifteck mock tender / chuck tender waar in het rund: langwerpige spier uit de schouder/voorhand; lijkt qua vorm op filet maar is geen filet pur." data-zone="schouder">
+              <div class="num">32</div>
+              <div class="body">
+                <h3>Valse filet</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> jumeau à bifteck</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> mock tender / chuck tender</p>
+                <p><strong>Waar in het rund:</strong> Langwerpige spier uit de schouder/voorhand; lijkt qua vorm op filet maar is geen filet pur.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="rundsnek nek, hals beef neck waar in het rund: helemaal vooraan, tussen kop en schouder." data-zone="nek">
+              <div class="num">33</div>
+              <div class="body">
+                <h3>Rundsnek</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> nek, hals</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> beef neck</p>
+                <p><strong>Waar in het rund:</strong> Helemaal vooraan, tussen kop en schouder.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="drierib stoofrib, voorste ribstuk chuck ribs / rib-chuck area (snijwijze verschilt) waar in het rund: voorste ribgedeelte, tussen nek en zesrib." data-zone="rib">
+              <div class="num">34</div>
+              <div class="body">
+                <h3>Drierib</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> stoofrib, voorste ribstuk</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> chuck ribs / rib-chuck area (snijwijze verschilt)</p>
+                <p><strong>Waar in het rund:</strong> Voorste ribgedeelte, tussen nek en zesrib.</p>
+                <a class="photo" href="https://www.slagers-vlaanderen.be/voeding/rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+          </div>
+        </section>
+        <section class="section">
+          <h2>Buik, borst &amp; middenrif</h2>
+          <div class="grid">
+            <article class="card" data-search="bavette bavette bavette / flank-type cut; terminologie verschilt waar in het rund: uit de flank/buikwand; lang en grofvezelig." data-zone="buik">
+              <div class="num">35</div>
+              <div class="body">
+                <h3>Bavette</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> bavette</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> bavette / flank-type cut; terminologie verschilt</p>
+                <p><strong>Waar in het rund:</strong> Uit de flank/buikwand; lang en grofvezelig.</p>
+                <a class="photo" href="https://butchery.be/steaks/bavette.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="flank / flanksteak bavette de flanchette flank steak waar in het rund: uit de onderste buikspieren, achter de ribben." data-zone="buik">
+              <div class="num">36</div>
+              <div class="body">
+                <h3>Flank / flanksteak</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> bavette de flanchette</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> flank steak</p>
+                <p><strong>Waar in het rund:</strong> Uit de onderste buikspieren, achter de ribben.</p>
+                <a class="photo" href="https://butchery.be/steaks/special-steaks/flank-steak.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="platte kraai — skirt steak; inside skirt; outside skirt waar in het rund: uit spieren van middenrif en onderste ribzone; lang en dun." data-zone="buik">
+              <div class="num">37</div>
+              <div class="body">
+                <h3>Platte kraai</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> —</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> skirt steak; inside skirt; outside skirt</p>
+                <p><strong>Waar in het rund:</strong> Uit spieren van middenrif en onderste ribzone; lang en dun.</p>
+                <a class="photo" href="https://butchery.be/recepten/outside-skirt-steak" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="longhaas onglet, kraaibiefstuk hanger steak waar in het rund: aan het middenrif, diep in de buikholte." data-zone="buik">
+              <div class="num">38</div>
+              <div class="body">
+                <h3>Longhaas</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> onglet, kraaibiefstuk</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> hanger steak</p>
+                <p><strong>Waar in het rund:</strong> Aan het middenrif, diep in de buikholte.</p>
+                <a class="photo" href="https://butchery.be/steaks/special-steaks/longhaas.html" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="runderborst rundsborst, borst beef brisket / brisket waar in het rund: onderzijde van de voorhand, voor en tussen de voorpoten." data-zone="borst">
+              <div class="num">39</div>
+              <div class="body">
+                <h3>Runderborst</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> rundsborst, borst</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> beef brisket / brisket</p>
+                <p><strong>Waar in het rund:</strong> Onderzijde van de voorhand, voor en tussen de voorpoten.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="brisket amerikaanse versnijding van runderborst brisket; beef brisket waar in het rund: uit de runderborst; bbq-versnijding met doorgaans flat en point." data-zone="borst">
+              <div class="num">40</div>
+              <div class="body">
+                <h3>Brisket</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> Amerikaanse versnijding van runderborst</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> brisket; beef brisket</p>
+                <p><strong>Waar in het rund:</strong> Uit de runderborst; BBQ-versnijding met doorgaans flat en point.</p>
+                <a class="photo" href="https://beefensteak.nl/recepten/brisket-bbq-recept/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="runderribben rundsribben short ribs; beef short ribs waar in het rund: onderste rib-/borstzone met vlees rond en tussen de ribben." data-zone="borst">
+              <div class="num">41</div>
+              <div class="body">
+                <h3>Runderribben</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> rundsribben</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> short ribs; beef short ribs</p>
+                <p><strong>Waar in het rund:</strong> Onderste rib-/borstzone met vlees rond en tussen de ribben.</p>
+                <a class="photo" href="https://www.slagerijvandecruys.be/producten/short-ribs" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="runderribben koreaanse stijl dwarsgesneden runderribben flanken-style short ribs korean short ribs la galbi kalbi" data-zone="borst">
+              <div class="num">45</div>
+              <div class="body">
+                <h3>Runderribben – Koreaanse stijl</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> dwarsgesneden runderribben</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> flanken-style short ribs, Korean short ribs, LA Galbi / Kalbi</p>
+                <p><strong>Waar in het rund:</strong> dezelfde short-rib/runderribzone, maar dun dwars door meerdere ribbotten gezaagd.</p>
+                <p>Typisch voor Koreaanse bereidingen: dunne repen met meerdere kleine botdoorsneden. Ze worden vaak gemarineerd en daarna gegrild, in de pan gebakken of onder de grill/in de oven bereid.</p>
+                <a class="photo" href="https://www.maangchi.com/ingredient/la-galbi-beef-short-ribs" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="borstlap dunne borst brisket flat / thin breast terminology varies waar in het rund: uit het dunnere onderste deel van de borst." data-zone="borst">
+              <div class="num">42</div>
+              <div class="body">
+                <h3>Borstlap</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> dunne borst</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> brisket flat / thin breast terminology varies</p>
+                <p><strong>Waar in het rund:</strong> Uit het dunnere onderste deel van de borst.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+            <article class="card" data-search="dik borststuk dikke borst brisket point / thick breast terminology varies waar in het rund: uit het dikkere voorste deel van de borst." data-zone="borst">
+              <div class="num">43</div>
+              <div class="body">
+                <h3>Dik borststuk</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> dikke borst</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> brisket point / thick breast terminology varies</p>
+                <p><strong>Waar in het rund:</strong> Uit het dikkere voorste deel van de borst.</p>
+                <a class="photo" href="https://hoeveslagerijbasile.be/soorten-rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+          </div>
+        </section>
+        <section class="section">
+          <h2>Poten</h2>
+          <div class="grid">
+            <article class="card" data-search="runderschenkel schenkel beef shank / shank waar in het rund: onderste deel van voor- of achterpoot." data-zone="schenkel">
+              <div class="num">44</div>
+              <div class="body">
+                <h3>Runderschenkel</h3>
+                <p><strong>Ook genoemd in België/Vlaanderen:</strong> schenkel</p>
+                <p class="international"><strong>Amerikaanse/internationale naam:</strong> beef shank / shank</p>
+                <p><strong>Waar in het rund:</strong> Onderste deel van voor- of achterpoot.</p>
+                <a class="photo" href="https://www.slagers-vlaanderen.be/voeding/rundvlees/" rel="noopener" target="_blank">📷 Bekijk echte foto / bron</a></div>
+            </article>
+          </div>
+        </section>
+        
+        <section class="sources" id="bronnen">
+          <h2>Bronnen en naamgebruik</h2>
+          <p>Belgische/Vlaamse vakbenamingen: <a href="https://www.slagers-vlaanderen.be/voeding/rundvlees/" target="_blank">Slagers Vlaanderen</a> en <a href="https://hoeveslagerijbasile.be/soorten-rundvlees/" target="_blank">Hoeveslagerij Basile</a>. Voor consumentennamen zijn daarnaast actuele assortimenten van Belgische supermarkten en gespecialiseerde vleeshandels geraadpleegd.</p>
+        </section>
+      </div>
+    </main>
+    <script>
+      const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],secs=[...document.querySelectorAll('.section')],cnt=document.getElementById('count'),filterLabel=document.getElementById('active-filter'),zoneTitle=document.getElementById('zone-title'),zoneDescription=document.getElementById('zone-description'),zoneNames=document.getElementById('zone-names'),zoneInfo= {
+        "filet": {
+          "title":"Filet pur & porties","desc":"De filet pur ligt inwendig langs de lendenwervels, onder de achterste rug. Daarom is hij gestippeld weergegeven.","names":"Filet pur · Chateaubriand · Tournedos"
+        },"rib": {
+          "title":"Rib & zesrib","desc":"Bovenste rug rond de ribben, met ontbeende steaks en grote sneden met ribbeen.","names":"Ribeye · Côte à l’os · Côte de boeuf · Tomahawk · Zesrib"
+        },"lende": {
+          "title":"Lende & rug","desc":"De bovenste achterrug, tussen het ribgedeelte en de bil. Het vlak loopt door tot tegen de ruglijn.","names":"Entrecote · T-bone · Porterhouse · Dunne lende · Rumsteak"
+        },"bil": {
+          "title":"Achterkwartier & bil","desc":"De grote spiermassa rond heup en achterbil, met verschillende afzonderlijke spieren en verkoopnamen.","names":"Picanha · Liesstuk · Kogelbiefstuk · Dikke, kleine en platte bil · Filet d’Anvers · Slagersbiefstuk"
+        },"schouder": {
+          "title":"Schouder & voorkwartier","desc":"Rond en onder het schouderblad: een grote zone met meerdere afzonderlijke spieren.","names":"Diamanthaas · Flat iron · Denver · Chuck eye · Schoudersteak · Valse filet"
+        },"nek": {
+          "title":"Nek & voorste rib","desc":"Direct achter de kop en vóór de schouder. De drierib vormt de overgang naar het verdere ribgedeelte.","names":"Rundsnek · Drierib"
+        },"buik": {
+          "title":"Buik, flank & middenrif","desc":"Onder de ribben en vóór de achterpoot. De vezel en vorm verschillen sterk per spier.","names":"Bavette · Flanksteak · Platte kraai · Longhaas"
+        },"borst": {
+          "title":"Borst & onderste ribben","desc":"Onderzijde van het voorkwartier en onderste ribzone, inclusief verschillende snijwijzen van runderribben.","names":"Runderborst · Brisket · Runderribben · Koreaanse dwarsgesneden ribben · Borstlap"
+        },"schenkel": {
+          "title":"Schenkel","desc":"Het onderste gespierde deel van de voor- en achterpoten.","names":"Runderschenkel"
+        }
+      };
+      let activeZone='';
+      function applyFilters() {
+        const t=q.value.trim().toLowerCase();
+        let n=0;
+        cards.forEach(c=> {
+          const ok=(!t||c.dataset.search.includes(t))&&(!activeZone||c.dataset.zone===activeZone);
+          c.classList.toggle('hidden',!ok);
+          if(ok)n++
+        });
+        secs.forEach(s=>s.classList.toggle('hidden',![...s.querySelectorAll('.card')].some(c=>!c.classList.contains('hidden'))));
+        cnt.textContent=n;
+        filterLabel.classList.toggle('visible',!!activeZone);
+        filterLabel.textContent=activeZone?'Actieve koe-zone: '+zoneInfo[activeZone].title:''
+      }function chooseZone(zone) {
+        activeZone=zone;
+        const info=zoneInfo[zone];
+        zoneTitle.textContent=info.title;
+        zoneDescription.textContent=info.desc;
+        zoneNames.textContent=info.names;
+        document.querySelectorAll('[data-zone-shape],[data-zone-button]').forEach(el=>el.classList.toggle('active',el.dataset.zoneShape===zone||el.dataset.zoneButton===zone));
+        applyFilters();
+        document.getElementById('namen').scrollIntoView( {
+          behavior:'smooth',block:'start'
+        })
+      }q.addEventListener('input',applyFilters);
+      document.querySelectorAll('[data-zone-shape],[data-zone-button]').forEach(el=> {
+        el.addEventListener('click',()=>chooseZone(el.dataset.zoneShape||el.dataset.zoneButton));
+        if(el.dataset.zoneShape) {
+          el.setAttribute('tabindex','0');
+          el.setAttribute('role','button');
+          el.addEventListener('keydown',e=> {
+            if(e.key==='Enter'||e.key===' ') {
+              e.preventDefault();
+              chooseZone(el.dataset.zoneShape)
+            }
+          })
+        }
+      });
+      document.getElementById('show-all').addEventListener('click',()=> {
+        activeZone='';
+        q.value='';
+        zoneTitle.textContent='Alle delen van het rund';
+        zoneDescription.textContent='Alle 45 kaarten zijn opnieuw zichtbaar.';
+        zoneNames.textContent='Gebruik de koe of het zoekveld om verder te verkennen.';
+        document.querySelectorAll('.active').forEach(el=>el.classList.remove('active'));
+        applyFilters()
+      });
+    </script>
+  </body>
+</html>
