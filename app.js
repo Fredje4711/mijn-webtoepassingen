@@ -24,13 +24,17 @@ if (typeof document !== 'undefined') {
     const label=app.device==='computer'?'Alleen computer':app.device==='phone'?'Vooral gsm':'Gsm en computer';
     const badge=el(app.device==='computer'?'button':'span','device-tag '+app.device,label),note=el('p','device-note',app.deviceNote);
     if(app.device==='computer'){badge.type='button';badge.setAttribute('aria-label','Uitleg: '+app.name+' alleen op computer');badge.addEventListener('click',()=>showComputerHelp(app,badge));}
-    const link=el('a','open-link',app.actionLabel || 'Toepassing openen');link.href=app.url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label',app.actionLabel ? app.name+' — '+app.actionLabel+' — '+label : app.name+' openen — '+label);link.append(icon('M8 3h13v13H8ZM3 8h5M3 8v13h13v-5'));
-    const guard=event=>{
-      const handheld=isHandheldDevice({userAgent:navigator.userAgent,mobile:navigator.userAgentData?.mobile,maxTouchPoints:navigator.maxTouchPoints||0,coarsePointer:matchMedia('(pointer: coarse)').matches,finePointer:matchMedia('(any-pointer: fine)').matches,smallScreen:matchMedia('(max-width: 767px)').matches});
-      if(app.device==='computer' && handheld){event.preventDefault();showComputerHelp(app,link);}
-    };
-    link.addEventListener('click',guard);link.addEventListener('auxclick',guard);
-    card.append(top);if(app.isNew){card.classList.add('newly-added');card.append(el('span','new-tag','Nieuw toegevoegd'));}card.append(title,description,badge);if(app.deviceNote)card.append(note);card.append(link);host.append(card);cards.push({card,app,search:[app.name,app.description,categories[app.category]].join(' ').toLocaleLowerCase('nl')});
+    card.append(top);if(app.isNew){card.classList.add('newly-added');card.append(el('span','new-tag','Nieuw toegevoegd'));}card.append(title,description,badge);if(app.deviceNote)card.append(note);
+    const actions=app.links || [{label:app.actionLabel || 'Toepassing openen',url:app.url}];
+    for(const action of actions){
+      const link=el('a','open-link',action.label);link.href=action.url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label',app.links || app.actionLabel ? app.name+' — '+action.label+' — '+label : app.name+' openen — '+label);link.append(icon('M8 3h13v13H8ZM3 8h5M3 8v13h13v-5'));
+      const guard=event=>{
+        const handheld=isHandheldDevice({userAgent:navigator.userAgent,mobile:navigator.userAgentData?.mobile,maxTouchPoints:navigator.maxTouchPoints||0,coarsePointer:matchMedia('(pointer: coarse)').matches,finePointer:matchMedia('(any-pointer: fine)').matches,smallScreen:matchMedia('(max-width: 767px)').matches});
+        if(app.device==='computer' && handheld){event.preventDefault();showComputerHelp(app,link);}
+      };
+      link.addEventListener('click',guard);link.addEventListener('auxclick',guard);card.append(link);
+    }
+    host.append(card);cards.push({card,app,search:[app.name,app.description,categories[app.category],...(app.searchTerms||[]),...(app.links||[]).map(x=>x.label)].join(' ').toLocaleLowerCase('nl')});
   }
   function filter(){const term=search.value.trim().toLocaleLowerCase('nl');let count=0;for(const c of cards){c.card.hidden=!(c.search.includes(term)&&(category.value==='all'||category.value===c.app.category)&&(device.value==='all'||device.value===c.app.device));if(!c.card.hidden)count++;}document.querySelector('#count').textContent=count+' '+(count===1?'toepassing':'toepassingen');document.querySelector('#empty').hidden=count>0;}
   search.addEventListener('input',filter);category.addEventListener('change',filter);device.addEventListener('change',filter);filter();

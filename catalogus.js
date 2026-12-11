@@ -82,15 +82,6 @@ window.CATALOGUS = [
     "deviceNote": ""
   },
   {
-    "id": "quiz-handleiding",
-    "name": "Handleiding Live Quiz",
-    "description": "Actuele handleiding voor voorbereiden, organiseren en spelen, met oefenuitleg en de korte uitlegvideo.",
-    "url": "https://fredje4711.github.io/live-diabetes-quiz/handleiding.html",
-    "category": "kennis",
-    "device": "both",
-    "deviceNote": ""
-  },
-  {
     "id": "duel",
     "name": "Koolhydraten Duel",
     "description": "Test je kennis in een speelse wedstrijd over koolhydraten.",
@@ -102,11 +93,24 @@ window.CATALOGUS = [
   {
     "id": "quiz-firebase",
     "name": "Live Diabetesquiz",
-    "description": "Organiseer een gezamenlijke diabetesquiz: de deelnemers antwoorden op hun gsm en de quizmaster bedient de quiz op computer.",
+    "description": "Speel of organiseer een gezamenlijke diabetesquiz. De bijhorende handleiding helpt bij voorbereiden, organiseren en spelen, met oefenuitleg en een korte uitlegvideo.",
     "url": "https://fredje4711.github.io/live-diabetes-quiz/",
     "category": "kennis",
     "device": "both",
-    "deviceNote": "Deelnemen op gsm. Organiseren op computer; groot scherm voor de zaal."
+    "deviceNote": "Deelnemen op gsm. Organiseren op computer; groot scherm voor de zaal.",
+    "links": [
+      {
+        "label": "Quiz openen",
+        "url": "https://fredje4711.github.io/live-diabetes-quiz/"
+      },
+      {
+        "label": "Handleiding openen",
+        "url": "https://fredje4711.github.io/live-diabetes-quiz/handleiding.html"
+      }
+    ],
+    "searchTerms": [
+      "Handleiding Live Quiz"
+    ]
   },
   {
     "id": "flashkaarten",

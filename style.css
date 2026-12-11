@@ -6,3 +6,6 @@
 
 /* Tijdelijke herkenning van de zes aanvullingen van 11 december. */
 .card.newly-added{border-color:#bfa45f}.new-tag{align-self:flex-start;background:#e7ca81;color:#18242a;border-radius:6px;padding:4px 10px;font:700 .82rem/1.5 system-ui,sans-serif;margin:0 0 14px}
+
+/* Afzonderlijke acties binnen één gezamenlijke toepassingstegel. */
+.open-link + .open-link{margin-top:12px}
