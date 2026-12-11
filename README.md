@@ -31,8 +31,13 @@ Apparaatherkenning geeft een gebruiksmelding en is geen toegangsbeveiliging.
 
 ## Aanvullingen van 11 december 2026
 
-30 tegels. Toegevoegd: standvideo 1 op 10, gesproken voorbeeld Dena, interactieve
+32 tegels. Toegevoegd: standvideo 1 op 10, gesproken voorbeeld Dena, interactieve
 diabetesuitleg, rundvleesgids, betaal-QR en het bestaande cijferdashboard.
 De 1-op-12-versie en interne werkaantekeningen zijn niet overgenomen.
 Rekeninggegevens voor de betaal-QR worden door de bezoeker zelf ingevuld;
 de gepubliceerde pagina bevat geen ingevulde rekening of testbetaling.
+
+Vandaag en Morgen is gekoppeld met vermelding van de vereiste aanmelding voor
+toegelaten mailadressen. De twee promotievideo’s van Diabetes Liga staan op
+GitHub Pages onder `nieuwsbrief/diabetes-liga-in-beeld/`. De acht nieuwste
+onderdelen hebben voorlopig het label Nieuw toegevoegd.

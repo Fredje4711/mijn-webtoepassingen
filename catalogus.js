@@ -285,5 +285,15 @@ window.CATALOGUS = [
     "device": "both",
     "deviceNote": "Alleen voor toegelaten mailadressen — aanmelden vereist.",
     "isNew": true
+  },
+  {
+    "id": "video",
+    "name": "Diabetes Liga in beeld",
+    "description": "Bekijk twee promotievideo’s van Diabetes Liga: een horizontale videoclip en een verticale YouTube Short.",
+    "url": "https://fredje4711.github.io/nieuwsbrief/diabetes-liga-in-beeld/",
+    "category": "media",
+    "device": "both",
+    "deviceNote": "De video’s worden afgespeeld via YouTube.",
+    "isNew": true
   }
 ];
