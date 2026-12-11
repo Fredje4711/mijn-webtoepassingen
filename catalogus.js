@@ -275,5 +275,15 @@ window.CATALOGUS = [
     "device": "both",
     "deviceNote": "",
     "isNew": true
+  },
+  {
+    "id": "morgen-online",
+    "name": "Diabetes Vandaag en Morgen — bestuurssite",
+    "description": "Open de bestuurssite van Diabetes Vandaag en Morgen. De inhoud is bestemd voor de personen die toegang hebben gekregen.",
+    "url": "https://diabetes-vandaag-en-morgen-bestuur.fredje4711.chatgpt.site",
+    "category": "websites",
+    "device": "both",
+    "deviceNote": "Alleen voor toegelaten mailadressen — aanmelden vereist.",
+    "isNew": true
   }
 ];
