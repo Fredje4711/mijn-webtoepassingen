@@ -31,7 +31,7 @@ Apparaatherkenning geeft een gebruiksmelding en is geen toegangsbeveiliging.
 
 ## Aanvullingen van 11 december 2026
 
-31 tegels voor 32 onderdelen. Toegevoegd: standvideo 1 op 10, gesproken voorbeeld Dena, interactieve
+27 tegels voor 32 onderdelen. Toegevoegd: standvideo 1 op 10, gesproken voorbeeld Dena, interactieve
 diabetesuitleg, rundvleesgids, betaal-QR en het bestaande cijferdashboard.
 De 1-op-12-versie en interne werkaantekeningen zijn niet overgenomen.
 Rekeninggegevens voor de betaal-QR worden door de bezoeker zelf ingevuld;
@@ -39,8 +39,11 @@ de gepubliceerde pagina bevat geen ingevulde rekening of testbetaling.
 
 Vandaag en Morgen is gekoppeld met vermelding van de vereiste aanmelding voor
 toegelaten mailadressen. De twee promotievideo’s van Diabetes Liga staan op
-GitHub Pages onder `nieuwsbrief/diabetes-liga-in-beeld/`. De acht nieuwste
-onderdelen hebben voorlopig het label Nieuw toegevoegd.
+GitHub Pages onder `nieuwsbrief/diabetes-liga-in-beeld/`. Nieuwe onderdelen houden voorlopig het label Nieuw toegevoegd; na groepering
+zijn dat zeven tegels.
 
 Live Diabetesquiz en Handleiding Live Quiz delen één tegel met twee aparte
 links. Zoeken op de oude handleidingnaam vindt ook deze gezamenlijke tegel.
+
+Ook de risicotesten met affiche, de interactieve en gesproken uitleg, en de
+twee cijferpresentaties delen elk één tegel met afzonderlijke bestaande links.

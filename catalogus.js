@@ -1,12 +1,33 @@
 window.CATALOGUS = [
   {
     "id": "cijfers",
-    "name": "Diabetes in Cijfers",
-    "description": "Interactieve cijfers en inzichten over diabetes in België en Limburg.",
+    "name": "Diabetescijfers",
+    "description": "Verken cijfers en inzichten over diabetes in België en Limburg. Bekijk ook de kaarten met de evolutie tussen 2013 en 2023.",
     "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/diabetes-in-cijfers/index.html",
     "category": "gezondheid",
     "device": "both",
-    "deviceNote": ""
+    "deviceNote": "",
+    "links": [
+      {
+        "label": "Diabetes in Cijfers",
+        "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/diabetes-in-cijfers/index.html"
+      },
+      {
+        "label": "Cijfers België en Limburg (2013–2023)",
+        "url": "https://fredje4711.github.io/belgie_evolutie/iframe%20versie/"
+      }
+    ],
+    "searchTerms": [
+      "Diabetes in Cijfers",
+      "Interactieve cijfers en inzichten over diabetes in België en Limburg.",
+      "Diabetescijfers België en Limburg",
+      "Verken de evolutie van diabetesregistraties tussen 2013 en 2023 op kaarten van provincies en Limburgse gemeenten."
+    ],
+    "combinedIds": [
+      "cijfers",
+      "repo-belgie_evolutie"
+    ],
+    "isNew": true
   },
   {
     "id": "ketovoor",
@@ -48,20 +69,38 @@ window.CATALOGUS = [
   {
     "id": "risicotest",
     "name": "Risicotest Diabetes",
-    "description": "Interactieve test die het risico op diabetes type 2 helpt inschatten.",
+    "description": "Doe de risicotest, kies de gsm-versie met een persoonlijk PDF-verslag of bekijk de bijbehorende affiche.",
     "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/risicotest-diabetes/index.html",
     "category": "gezondheid",
     "device": "both",
-    "deviceNote": ""
-  },
-  {
-    "id": "risicotest-gsm",
-    "name": "Risicotest — gsm en persoonlijk verslag",
-    "description": "Open de mobiele risicotest met een persoonlijk PDF-verslag.",
-    "url": "https://fredje4711.github.io/bevraging/risicotest/index.html",
-    "category": "gezondheid",
-    "device": "both",
-    "deviceNote": ""
+    "deviceNote": "Affiche: PDF bekijken op gsm of computer. Bewerken in PowerPoint op computer.",
+    "links": [
+      {
+        "label": "Gewone risicotest",
+        "url": "https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/risicotest-diabetes/index.html"
+      },
+      {
+        "label": "Gsm-test met persoonlijk verslag",
+        "url": "https://fredje4711.github.io/bevraging/risicotest/index.html"
+      },
+      {
+        "label": "Affiche bekijken",
+        "url": "https://fredje4711.github.io/bevraging/risicotest/affiche.html"
+      }
+    ],
+    "searchTerms": [
+      "Risicotest Diabetes",
+      "Interactieve test die het risico op diabetes type 2 helpt inschatten.",
+      "Risicotest — gsm en persoonlijk verslag",
+      "Open de mobiele risicotest met een persoonlijk PDF-verslag.",
+      "Affiche bij de risicotest",
+      "Bekijk of download de affiche bij de mobiele risicotest. Er is een PDF en een bewerkbaar PowerPointbestand."
+    ],
+    "combinedIds": [
+      "risicotest",
+      "risicotest-gsm",
+      "risicotest-affiche"
+    ]
   },
   {
     "id": "diabetes-qa",
@@ -194,15 +233,6 @@ window.CATALOGUS = [
     "deviceNote": ""
   },
   {
-    "id": "risicotest-affiche",
-    "name": "Affiche bij de risicotest",
-    "description": "Bekijk of download de affiche bij de mobiele risicotest. Er is een PDF en een bewerkbaar PowerPointbestand.",
-    "url": "https://fredje4711.github.io/bevraging/risicotest/affiche.html",
-    "category": "hulpmiddelen",
-    "device": "both",
-    "deviceNote": "PDF bekijken op gsm of computer. Bewerken in PowerPoint op computer."
-  },
-  {
     "id": "wifi-qr",
     "name": "WiFi QR-codegenerator",
     "description": "Maak een QR-code waarmee een telefoon snel met een wifinetwerk verbindt.",
@@ -231,24 +261,34 @@ window.CATALOGUS = [
     "isNew": true
   },
   {
-    "id": "beeld-dena",
-    "name": "Diabetes in beeld — gesproken voorbeeld",
-    "description": "Een gesproken en bewegend voorbeeld over insuline en glucoseopname, met de Vlaamse stem Dena.",
-    "url": "toepassingen/gesproken-voorbeeld/",
-    "category": "media",
-    "device": "both",
-    "deviceNote": "",
-    "isNew": true
-  },
-  {
     "id": "beeld-uitleg",
-    "name": "Diabetes in beeld — interactieve uitleg",
-    "description": "Ontdek in kleine stappen hoe voeding, glucose en insuline samenwerken. Met beelden en verdiepende uitleg.",
+    "name": "Diabetes in beeld — uitleg",
+    "description": "Ontdek hoe voeding, glucose en insuline samenwerken. Kies de interactieve uitleg of het gesproken voorbeeld met de Vlaamse stem Dena.",
     "url": "toepassingen/diabetes-uitleg/",
     "category": "kennis",
     "device": "both",
     "deviceNote": "",
-    "isNew": true
+    "isNew": true,
+    "links": [
+      {
+        "label": "Interactieve uitleg",
+        "url": "toepassingen/diabetes-uitleg/"
+      },
+      {
+        "label": "Gesproken voorbeeld met Dena",
+        "url": "toepassingen/gesproken-voorbeeld/"
+      }
+    ],
+    "searchTerms": [
+      "Diabetes in beeld — interactieve uitleg",
+      "Ontdek in kleine stappen hoe voeding, glucose en insuline samenwerken. Met beelden en verdiepende uitleg.",
+      "Diabetes in beeld — gesproken voorbeeld",
+      "Een gesproken en bewegend voorbeeld over insuline en glucoseopname, met de Vlaamse stem Dena."
+    ],
+    "combinedIds": [
+      "beeld-uitleg",
+      "beeld-dena"
+    ]
   },
   {
     "id": "rundvlees",
@@ -268,16 +308,6 @@ window.CATALOGUS = [
     "category": "hulpmiddelen",
     "device": "both",
     "deviceNote": "Controleer rekeningnummer, naam en bedrag vóór gebruik.",
-    "isNew": true
-  },
-  {
-    "id": "repo-belgie_evolutie",
-    "name": "Diabetescijfers België en Limburg",
-    "description": "Verken de evolutie van diabetesregistraties tussen 2013 en 2023 op kaarten van provincies en Limburgse gemeenten.",
-    "url": "https://fredje4711.github.io/belgie_evolutie/iframe%20versie/",
-    "category": "gezondheid",
-    "device": "both",
-    "deviceNote": "",
     "isNew": true
   },
   {
