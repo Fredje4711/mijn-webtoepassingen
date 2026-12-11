@@ -39,8 +39,7 @@ de gepubliceerde pagina bevat geen ingevulde rekening of testbetaling.
 
 Vandaag en Morgen is gekoppeld met vermelding van de vereiste aanmelding voor
 toegelaten mailadressen. De twee promotievideo’s van Diabetes Liga staan op
-GitHub Pages onder `nieuwsbrief/diabetes-liga-in-beeld/`. Nieuwe onderdelen houden voorlopig het label Nieuw toegevoegd; na groepering
-zijn dat zeven tegels.
+GitHub Pages onder `nieuwsbrief/diabetes-liga-in-beeld/`.
 
 Live Diabetesquiz en Handleiding Live Quiz delen één tegel met twee aparte
 links. Zoeken op de oude handleidingnaam vindt ook deze gezamenlijke tegel.

@@ -26,8 +26,7 @@ window.CATALOGUS = [
     "combinedIds": [
       "cijfers",
       "repo-belgie_evolutie"
-    ],
-    "isNew": true
+    ]
   },
   {
     "id": "ketovoor",
@@ -257,8 +256,7 @@ window.CATALOGUS = [
     "url": "toepassingen/standvideo/",
     "category": "media",
     "device": "both",
-    "deviceNote": "",
-    "isNew": true
+    "deviceNote": ""
   },
   {
     "id": "beeld-uitleg",
@@ -268,7 +266,6 @@ window.CATALOGUS = [
     "category": "kennis",
     "device": "both",
     "deviceNote": "",
-    "isNew": true,
     "links": [
       {
         "label": "Interactieve uitleg",
@@ -297,8 +294,7 @@ window.CATALOGUS = [
     "url": "toepassingen/rundvleesgids/",
     "category": "kennis",
     "device": "both",
-    "deviceNote": "",
-    "isNew": true
+    "deviceNote": ""
   },
   {
     "id": "betaal-qr",
@@ -307,8 +303,7 @@ window.CATALOGUS = [
     "url": "toepassingen/betaal-qr/",
     "category": "hulpmiddelen",
     "device": "both",
-    "deviceNote": "Controleer rekeningnummer, naam en bedrag vóór gebruik.",
-    "isNew": true
+    "deviceNote": "Controleer rekeningnummer, naam en bedrag vóór gebruik."
   },
   {
     "id": "morgen-online",
@@ -317,8 +312,7 @@ window.CATALOGUS = [
     "url": "https://diabetes-vandaag-en-morgen-bestuur.fredje4711.chatgpt.site",
     "category": "websites",
     "device": "both",
-    "deviceNote": "Alleen voor toegelaten mailadressen — aanmelden vereist.",
-    "isNew": true
+    "deviceNote": "Alleen voor toegelaten mailadressen — aanmelden vereist."
   },
   {
     "id": "video",
@@ -327,7 +321,6 @@ window.CATALOGUS = [
     "url": "https://fredje4711.github.io/nieuwsbrief/diabetes-liga-in-beeld/",
     "category": "media",
     "device": "both",
-    "deviceNote": "De video’s worden afgespeeld via YouTube.",
-    "isNew": true
+    "deviceNote": "De video’s worden afgespeeld via YouTube."
   }
 ];
